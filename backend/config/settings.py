@@ -34,6 +34,7 @@ INSTALLED_APPS = [
     "rest_framework_simplejwt.token_blacklist",
     # Local apps
     "apps.accounts",
+    "apps.blogs",
 ]
 
 MIDDLEWARE = [

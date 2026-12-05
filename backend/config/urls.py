@@ -11,6 +11,7 @@ urlpatterns = [
     path("admin/", admin.site.urls),
     path("api/health/", health_check, name="health-check"),
     path("api/auth/", include("apps.accounts.urls")),
+    path("api/blogs/", include("apps.blogs.urls")),
 ]
 
 handler404 = "core.exceptions.custom_404_view"
