@@ -44,7 +44,6 @@ A full-stack Blog Application built with **Next.js (App Router, JavaScript, Tail
 │   │   └── lib/                # api.js, validation.js, format.js
 │   ├── package.json
 │   └── .env.example
-├── skills/blog-app-blueprint/  # Phased architecture & build guide
 └── README.md
 ```
 
